@@ -1,0 +1,11 @@
+requests
+openai
+pandas
+python-dotenv
+pillow
+aisuite
+tavily-python
+ipython
+duckduckgo-search
+google-generativeai
+google-cloud-aiplatform

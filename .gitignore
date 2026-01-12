@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.png
+*.jpg
+campaign_summary_*.md
+ipynb_checkpoints/
